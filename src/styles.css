@@ -1,0 +1,20 @@
+/* styles.css */
+.hero {
+  background-image: url("./images/background.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 400px;              /* jitni height chahiye */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero button {
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  background-color: #e63946;  /* red button, food theme ke liye achha */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
